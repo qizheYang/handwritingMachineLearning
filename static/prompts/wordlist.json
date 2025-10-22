@@ -1,0 +1,43 @@
+{
+  "words": [
+    "the", "be", "to", "of", "and", "a", "in", "that", "have", "I",
+    "it", "for", "not", "on", "with", "he", "as", "you", "do", "at",
+    "this", "but", "his", "by", "from", "they", "we", "say", "her", "she",
+    "or", "an", "will", "my", "one", "all", "would", "there", "their", "what",
+    "so", "up", "out", "if", "about", "who", "get", "which", "go", "me",
+    "when", "make", "can", "like", "time", "no", "just", "him", "know", "take",
+    "people", "into", "year", "your", "good", "some", "could", "them", "see", "other",
+    "than", "then", "now", "look", "only", "come", "its", "over", "think", "also",
+    "back", "after", "use", "two", "how", "our", "work", "first", "well", "way",
+    "even", "new", "want", "because", "any", "these", "give", "day", "most", "us",
+    "is", "was", "are", "been", "has", "had", "were", "said", "did", "having",
+    "may", "should", "must", "shall", "might", "would", "could", "can", "will", "am",
+    "being", "does", "done", "going", "gone", "got", "getting", "made", "making", "put",
+    "putting", "set", "setting", "came", "coming", "went", "going", "saw", "seen", "see",
+    "seeing", "knew", "known", "know", "knowing", "thought", "thinking", "think", "took", "taken",
+    "take", "taking", "found", "finding", "find", "gave", "given", "give", "giving", "told",
+    "telling", "tell", "asked", "asking", "ask", "worked", "working", "work", "called", "calling",
+    "call", "tried", "trying", "try", "needed", "needing", "need", "felt", "feeling", "feel",
+    "became", "becoming", "become", "left", "leaving", "leave", "meant", "meaning", "mean", "kept",
+    "keeping", "keep", "let", "letting", "began", "begun", "beginning", "begin", "seemed", "seeming",
+    "seem", "helped", "helping", "help", "talked", "talking", "talk", "turned", "turning", "turn",
+    "started", "starting", "start", "showed", "shown", "showing", "show", "heard", "hearing", "hear",
+    "played", "playing", "play", "ran", "running", "run", "moved", "moving", "move", "lived",
+    "living", "live", "believed", "believing", "believe", "brought", "bringing", "bring", "happened", "happening",
+    "happen", "wrote", "written", "writing", "write", "provided", "providing", "provide", "sat", "sitting"
+  ],
+  "proper_nouns": [
+    "China", "United States", "America", "Japan", "Germany", "France", "England", "Canada",
+    "Australia", "India", "Brazil", "Mexico", "Italy", "Spain", "Russia", "Korea",
+    "New York", "Los Angeles", "London", "Paris", "Tokyo", "Beijing", "Shanghai", "Seoul",
+    "Berlin", "Rome", "Madrid", "Toronto", "Sydney", "Mumbai", "San Francisco", "Chicago",
+    "Apple", "Google", "Microsoft", "Amazon", "Facebook", "Tesla", "Netflix", "Samsung",
+    "John", "Mary", "David", "Sarah", "Michael", "Jennifer", "Robert", "Linda",
+    "James", "Patricia", "William", "Elizabeth", "Richard", "Barbara", "Joseph", "Susan",
+    "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday",
+    "January", "February", "March", "April", "May", "June", "July", "August",
+    "September", "October", "November", "December",
+    "Christmas", "Easter", "Halloween", "Thanksgiving", "New Year",
+    "iPhone", "iPad", "Android", "Windows", "MacBook", "PlayStation", "Xbox"
+  ]
+}

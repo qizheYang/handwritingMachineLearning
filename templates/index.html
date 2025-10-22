@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Handwriting Collector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="stats">
+        <div>Saved: <strong id="savedCount">0</strong></div>
+        <div>Progress: <strong id="progress">0/0</strong></div>
+    </div>
+
+    <div class="header">
+        <div class="prompt-text" id="promptText">Loading...</div>
+        <div class="instruction">Write the text above using Apple Pencil</div>
+        <div class="progress-info" id="progressInfo">Loading prompts...</div>
+    </div>
+
+    <div class="canvas-container">
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <div class="controls">
+        <button class="btn-clear" id="clearBtn">🗑️ Clear</button>
+        <button class="btn-rewrite" id="rewriteBtn">🔄 Rewrite</button>
+        <button class="btn-save" id="saveBtn">💾 Save</button>
+    </div>
+
+    <div class="secondary-controls">
+        <button class="btn-export" id="exportBtn">📦 Export All</button>
+        <button class="btn-prev" id="prevBtn">⬅️ Previous</button>
+        <button class="btn-next" id="nextBtn">➡️ Next</button>
+    </div>
+
+    <script type="module" src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
